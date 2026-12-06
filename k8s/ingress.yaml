@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: k8s-cost-radar
+  namespace: k8s-cost-radar
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: k8s-cost-radar.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: k8s-cost-radar
+                port:
+                  name: http
+  tls:
+    - hosts: [k8s-cost-radar.example.com]
+      secretName: k8s-cost-radar-tls
