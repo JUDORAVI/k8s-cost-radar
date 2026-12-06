@@ -1,3 +1,3 @@
-module github.com/JUDORAVI/sre-k8s-cost-radar
+module github.com/JUDORAVI/k8s-cost-radar
 
 go 1.22

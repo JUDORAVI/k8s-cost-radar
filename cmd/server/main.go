@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/JUDORAVI/sre-k8s-cost-radar/internal/app"
+	"github.com/JUDORAVI/k8s-cost-radar/internal/app"
 )
 
 func main() {
